@@ -85,3 +85,19 @@ python main.py
 
 
 -----------------------------------------------------------------------------------------------------------------
+
+
+---
+
+## Validation and engineering roadmap
+
+Describe the restaurant-review corpus and test citation grounding, retrieval relevance and unsupported-question handling.
+
+The items below are planned improvements, **not completed or verified results**.
+
+- [ ] Test setup in a clean environment and document exact run commands.
+- [ ] Add automated tests for core behavior and common errors.
+- [ ] Document dataset/source provenance and representative sample output.
+- [ ] Publish reproducible evaluation metrics or explain why they are not applicable.
+- [ ] Add a screenshot or demo and document limitations.
+- [ ] Keep secrets and generated artifacts out of version control.
